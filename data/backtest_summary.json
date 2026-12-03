@@ -133,14 +133,14 @@
   },
   {
     "report_date": "2026-11-20",
-    "backtest_date": "2026-12-02",
+    "backtest_date": "2026-12-03",
     "benchmark": "上证指数 (000001)",
-    "benchmark_return_pct": 0.25,
-    "portfolio_avg_return_pct": -1.14,
-    "portfolio_avg_max_return_pct": 1.15,
-    "portfolio_alpha_pct": -1.39,
-    "win_rate_pct": 40.0,
-    "beat_bench_rate_pct": 40.0,
+    "benchmark_return_pct": -0.1,
+    "portfolio_avg_return_pct": -0.26,
+    "portfolio_avg_max_return_pct": 1.22,
+    "portfolio_alpha_pct": -0.16,
+    "win_rate_pct": 60.0,
+    "beat_bench_rate_pct": 60.0,
     "stocks_count": 10
   }
 ]
