@@ -2,12 +2,12 @@
   "report_date": "2026-11-20",
   "backtest_date": "2026-12-16",
   "benchmark": "上证指数 (000001)",
-  "benchmark_return_pct": 0.05,
-  "portfolio_avg_return_pct": 0.51,
-  "portfolio_avg_max_return_pct": 1.58,
-  "portfolio_alpha_pct": 0.46,
-  "win_rate_pct": 70.0,
-  "beat_bench_rate_pct": 70.0,
+  "benchmark_return_pct": -0.15,
+  "portfolio_avg_return_pct": 0.86,
+  "portfolio_avg_max_return_pct": 2.5,
+  "portfolio_alpha_pct": 1.01,
+  "win_rate_pct": 50.0,
+  "beat_bench_rate_pct": 50.0,
   "details": [
     {
       "stock_code": "000887",
@@ -15,13 +15,13 @@
       "score": 69.0,
       "t_close": 15.48,
       "t1_open": 15.39,
-      "t1_high": 15.68,
+      "t1_high": 15.95,
       "t1_low": 15.34,
-      "t1_close": 15.66,
-      "return_pct": 1.16,
-      "max_return_pct": 1.29,
+      "t1_close": 15.75,
+      "return_pct": 1.74,
+      "max_return_pct": 3.04,
       "max_drawdown_pct": -0.9,
-      "alpha_vs_bench": 1.11
+      "alpha_vs_bench": 1.89
     },
     {
       "stock_code": "002432",
@@ -31,11 +31,11 @@
       "t1_open": 55.59,
       "t1_high": 58.86,
       "t1_low": 54.46,
-      "t1_close": 57.69,
-      "return_pct": 2.51,
+      "t1_close": 56.91,
+      "return_pct": 1.12,
       "max_return_pct": 4.58,
       "max_drawdown_pct": -3.23,
-      "alpha_vs_bench": 2.46
+      "alpha_vs_bench": 1.27
     },
     {
       "stock_code": "002241",
@@ -43,13 +43,13 @@
       "score": 70.0,
       "t_close": 21.75,
       "t1_open": 21.6,
-      "t1_high": 22.6,
+      "t1_high": 22.68,
       "t1_low": 21.58,
-      "t1_close": 22.44,
-      "return_pct": 3.17,
-      "max_return_pct": 3.91,
+      "t1_close": 22.59,
+      "return_pct": 3.86,
+      "max_return_pct": 4.28,
       "max_drawdown_pct": -0.78,
-      "alpha_vs_bench": 3.12
+      "alpha_vs_bench": 4.01
     },
     {
       "stock_code": "002048",
@@ -57,13 +57,13 @@
       "score": 69.0,
       "t_close": 19.45,
       "t1_open": 19.23,
-      "t1_high": 19.8,
+      "t1_high": 20.94,
       "t1_low": 19.2,
-      "t1_close": 19.68,
-      "return_pct": 1.18,
-      "max_return_pct": 1.8,
+      "t1_close": 20.64,
+      "return_pct": 6.12,
+      "max_return_pct": 7.66,
       "max_drawdown_pct": -1.29,
-      "alpha_vs_bench": 1.13
+      "alpha_vs_bench": 6.27
     },
     {
       "stock_code": "601717",
@@ -73,11 +73,11 @@
       "t1_open": 16.83,
       "t1_high": 16.97,
       "t1_low": 16.69,
-      "t1_close": 16.81,
-      "return_pct": -0.77,
+      "t1_close": 16.87,
+      "return_pct": -0.41,
       "max_return_pct": 0.18,
       "max_drawdown_pct": -1.48,
-      "alpha_vs_bench": -0.82
+      "alpha_vs_bench": -0.26
     },
     {
       "stock_code": "603799",
@@ -87,11 +87,11 @@
       "t1_open": 33.65,
       "t1_high": 34.68,
       "t1_low": 33.56,
-      "t1_close": 34.22,
-      "return_pct": 1.12,
+      "t1_close": 34.32,
+      "return_pct": 1.42,
       "max_return_pct": 2.48,
       "max_drawdown_pct": -0.83,
-      "alpha_vs_bench": 1.07
+      "alpha_vs_bench": 1.57
     },
     {
       "stock_code": "600863",
@@ -105,7 +105,7 @@
       "return_pct": -0.91,
       "max_return_pct": 0.73,
       "max_drawdown_pct": -1.46,
-      "alpha_vs_bench": -0.96
+      "alpha_vs_bench": -0.76
     },
     {
       "stock_code": "002532",
@@ -113,13 +113,13 @@
       "score": 78.0,
       "t_close": 10.17,
       "t1_open": 10.12,
-      "t1_high": 10.23,
+      "t1_high": 10.29,
       "t1_low": 10.11,
-      "t1_close": 10.18,
-      "return_pct": 0.1,
-      "max_return_pct": 0.59,
+      "t1_close": 10.14,
+      "return_pct": -0.29,
+      "max_return_pct": 1.18,
       "max_drawdown_pct": -0.59,
-      "alpha_vs_bench": 0.05
+      "alpha_vs_bench": -0.14
     },
     {
       "stock_code": "600595",
@@ -127,13 +127,13 @@
       "score": 63.0,
       "t_close": 4.68,
       "t1_open": 4.65,
-      "t1_high": 4.7,
+      "t1_high": 4.73,
       "t1_low": 4.63,
-      "t1_close": 4.69,
-      "return_pct": 0.21,
-      "max_return_pct": 0.43,
+      "t1_close": 4.66,
+      "return_pct": -0.43,
+      "max_return_pct": 1.07,
       "max_drawdown_pct": -1.07,
-      "alpha_vs_bench": 0.16
+      "alpha_vs_bench": -0.28
     },
     {
       "stock_code": "600312",
@@ -143,11 +143,11 @@
       "t1_open": 25.0,
       "t1_high": 25.29,
       "t1_low": 24.17,
-      "t1_close": 24.66,
-      "return_pct": -2.68,
+      "t1_close": 24.42,
+      "return_pct": -3.63,
       "max_return_pct": -0.2,
       "max_drawdown_pct": -4.62,
-      "alpha_vs_bench": -2.73
+      "alpha_vs_bench": -3.48
     }
   ]
 }
